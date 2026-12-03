@@ -63,12 +63,30 @@ Urban-Regeneration-Stochastic-Model/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
+```
 
-## QuickStart
+---
 
-git clone [https://github.com/jneirarivas/Urban-Regeneration-Stochastic-Model.git](https://github.com/jneirarivas/Urban-Regeneration-Stochastic-Model.git)
-cd Urban-Regeneration-Stochastic-Model
+## Quickstart
 
-pip install -r requirements.txt
+1. **Clone the repository:**
+   ```bash
+   git clone https://github.com/jneirarivas/Urban-Regeneration-Stochastic-Model.git
+   cd Urban-Regeneration-Stochastic-Model
+   ```
 
-jupyter notebook notebooks/RadarUrbano_Model.ipynb
+2. **Install dependencies:**
+   ```bash
+   pip install -r requirements.txt
+   ```
+
+3. **Run the simulation and export the interactive map:**
+   ```bash
+   jupyter notebook notebooks/RadarUrbano_Model.ipynb
+   ```
+
+---
+
+## Attribution & License
+
+Developed in a multidisciplinary team for the **ECOADE Sustainable Cities Hackathon** (2nd Place). This repository covers the **geospatial grid simulation, multi-objective scoring engine, Phase-2 spillover model, and interactive web exporter**. Released under the [MIT License](LICENSE).
