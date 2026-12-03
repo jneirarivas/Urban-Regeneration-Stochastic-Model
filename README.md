@@ -63,3 +63,12 @@ Urban-Regeneration-Stochastic-Model/
 ├── .gitignore
 ├── requirements.txt
 └── README.md
+
+## QuickStart
+
+git clone [https://github.com/jneirarivas/Urban-Regeneration-Stochastic-Model.git](https://github.com/jneirarivas/Urban-Regeneration-Stochastic-Model.git)
+cd Urban-Regeneration-Stochastic-Model
+
+pip install -r requirements.txt
+
+jupyter notebook notebooks/RadarUrbano_Model.ipynb
