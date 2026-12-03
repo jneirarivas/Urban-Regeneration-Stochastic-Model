@@ -1,7 +1,7 @@
 # Radar Urbano — Geospatial & Stochastic Urban Regeneration Model
 
 > **2nd Place — ECOADE Sustainable Cities Hackathon (2026)**  
-> **Interactive Web App:** [Live Geospatial Optimizer (GitHub Pages)][https://jneirarivas.github.io/Urban-Regeneration-Stochastic-Model/](https://jneirarivas.github.io/Urban-Regeneration-Stochastic-Model/)
+> **Interactive Web App:** [Live Geospatial Optimizer (GitHub Pages)](https://jneirarivas.github.io/Urban-Regeneration-Stochastic-Model/)
 
 ## Overview
 
@@ -55,9 +55,9 @@ Running the notebook exports a standalone Leaflet + JavaScript interactive dashb
 ## Repository Structure
 
 ```text
-Radar-Urbano-Spatial-Model/
+Urban-Regeneration-Stochastic-Model/
 ├── docs/
-│   └── index.html             # Standalone interactive Leaflet dashboard (GitHub Pages)
+│   └── index.html              # Standalone interactive Leaflet dashboard (GitHub Pages)
 ├── notebooks/
 │   └── RadarUrbano_Model.ipynb # Grid simulation, scoring engine, ipywidgets & HTML exporter
 ├── .gitignore
